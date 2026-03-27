@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: nyt-food-diet-api
+    env: python
+    startCommand: python serve.py
+    envVars:
+      - key: NYT_API_KEY
+        sync: false

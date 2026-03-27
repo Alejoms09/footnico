@@ -1,0 +1,24 @@
+{
+  "name": "NYT Food & Diet Explorer",
+  "short_name": "NYT Books",
+  "description": "App PWA para consultar libros del New York Times por autor, categoria, fecha, titulo e ISBN.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f0e6",
+  "theme_color": "#d25d2f",
+  "icons": [
+    {
+      "src": "assets/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

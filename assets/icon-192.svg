@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="NYT Books">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7be76"/>
+      <stop offset="100%" stop-color="#d25d2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="36" fill="url(#bg)"/>
+  <path d="M44 44h104a8 8 0 0 1 8 8v88a8 8 0 0 1-8 8H44a8 8 0 0 1-8-8V52a8 8 0 0 1 8-8z" fill="#fff7ef"/>
+  <path d="M64 76h64M64 96h64M64 116h44" stroke="#8f3110" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="146" cy="126" r="18" fill="#2d6858"/>
+  <path d="M138 126l6 6 10-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
